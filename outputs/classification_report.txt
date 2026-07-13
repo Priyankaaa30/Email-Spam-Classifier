@@ -1,0 +1,16 @@
+Best Model: Logistic Regression
+
+              precision    recall  f1-score   support
+
+         ham       1.00      1.00      1.00        70
+        spam       1.00      1.00      1.00        70
+
+    accuracy                           1.00       140
+   macro avg       1.00      1.00      1.00       140
+weighted avg       1.00      1.00      1.00       140
+
+
+Model Comparison:
+                     accuracy  precision  recall        f1
+Naive Bayes          0.992857   0.985915     1.0  0.992908
+Logistic Regression  1.000000   1.000000     1.0  1.000000
