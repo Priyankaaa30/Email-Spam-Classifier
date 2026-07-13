@@ -1,10 +1,15 @@
 # 📧 Email Spam Classifier
 
 **Intern Name:** Priyanka Rajput
+
 **Intern ID:** CITS5464
+
 **Internship Domain:** Artificial Intelligence
+
 **No. of Weeks:** 4 Weeks
-**Project Name:** Task 1 — Email Spam Classifier
+
+**Project Name:** Email Spam Classifier
+
 **Project Scope:** Build a machine learning model that classifies emails as **Spam** or **Ham (legitimate)** using Natural Language Processing (NLP) and classification algorithms.
 
 ---
